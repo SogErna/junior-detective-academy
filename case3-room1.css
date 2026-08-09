@@ -1,0 +1,75 @@
+.classroom-terminal {
+  background: linear-gradient(#173143dd, #08151de8),
+    url('assets/escape-monday.png') center/cover;
+}
+.lesson-board {
+  position: relative;
+  z-index: 2;
+  width: 85%;
+  margin: 15px auto;
+  padding: 18px;
+  background: #203d31;
+  border: 8px solid #795230;
+  box-shadow: 0 12px 25px #0008;
+}
+.lesson-head {
+  display: block !important;
+  text-align: center;
+  color: #ffd176;
+  font-weight: 900;
+  letter-spacing: .12em;
+}
+.lesson-board > div:not(.lesson-head) {
+  display: flex;
+  justify-content: space-between;
+  padding: 9px 13px;
+  margin: 4px;
+  background: #ffffff0c;
+  border-bottom: 1px solid #ffffff18;
+}
+.lesson-board b { color: #ffcb59; }
+.entry-pass {
+  position: relative;
+  z-index: 2;
+  width: 70%;
+  margin: 24px auto;
+  padding: 16px;
+  background: #dfc891;
+  color: #251a12;
+  border-left: 7px solid #347fd1;
+  transform: rotate(-2deg);
+  box-shadow: 0 8px 18px #0008;
+}
+.entry-pass span, .entry-pass small { display: block; }
+.entry-pass b {
+  display: block;
+  margin: 7px 0;
+  font: 800 18px monospace;
+}
+.scan-meter {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 7px;
+  margin: 18px 0;
+}
+.scan-meter i {
+  height: 8px;
+  border-radius: 8px;
+  background: #ffffff16;
+}
+.scan-meter i.active {
+  background: #6dd084;
+  box-shadow: 0 0 10px #6dd084;
+}
+.terminal-question {
+  padding: 17px;
+  background: #07161ddd;
+  border: 1px solid #ffffff17;
+  border-radius: 8px;
+}
+.terminal-question > p {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.45;
+}
+.easy-password{margin-top:20px}.art-clue{padding:15px;margin:12px 0;background:#e7d19c;color:#291c11;border-left:5px solid #a34fc5;border-radius:5px}.art-clue b{display:block;color:#6d3186;margin-bottom:5px}.art-clue strong{color:#8e2f76;text-transform:uppercase}.password-files{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:15px}.password-files button{padding:17px 8px;border:2px solid #96703b;border-radius:8px;background:#f5e4bd;color:#281a0e;font-weight:900;cursor:pointer}.password-files button:hover{background:#ffd16f;transform:translateY(-2px)}.password-files span{display:block;font-size:32px;margin-bottom:5px}@media(max-width:520px){.password-files{grid-template-columns:1fr}}

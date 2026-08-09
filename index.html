@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0c0b08" />
+  <title>Junior Detective Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&family=Rye&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="case1.css" />
+  <link rel="stylesheet" href="case1-smoothing.css" />
+  <link rel="stylesheet" href="case2.css" />
+  <link rel="stylesheet" href="case3.css" />
+  <link rel="stylesheet" href="case3-room1.css" />
+</head>
+<body>
+  <main class="opening-page" aria-label="Junior Detective Academy case selection">
+    <div class="concept-stage">
+      <img src="assets/academy-opening.png" alt="Junior Detective Academy desk with three available mystery cases" />
+      <button class="hotspot case-one" data-case="001" aria-label="Start case 001: The Missing Morning"></button>
+      <button class="hotspot case-two" data-case="002" aria-label="Start case 002: The Lost Vlogger"></button>
+      <button class="hotspot case-three" data-case="003" aria-label="Start case 003: Escape from Monday"></button>
+      <button class="hotspot sound-hotspot" id="sound-toggle" aria-label="Turn detective music on" aria-pressed="false"></button>
+      <button class="hotspot settings-hotspot" id="settings-button" aria-label="Open settings"></button>
+    </div>
+  </main>
+
+  <section id="case-one-game" class="game-shell" hidden aria-live="polite"></section>
+  <section id="case-two-game" class="vlog-shell" hidden aria-live="polite"></section>
+  <section id="case-three-game" class="escape-shell" hidden aria-live="polite"></section>
+
+  <dialog id="case-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close case">×</button>
+    <div class="dialog-art"><img id="dialog-image" alt="" /></div>
+    <div class="dialog-copy">
+      <div class="dialog-label" id="dialog-label"></div>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-description"></p>
+      <div class="briefing"><span>First clue</span><strong id="dialog-clue"></strong></div>
+      <button class="begin-button" id="begin-case" type="button"><span>Begin investigation</span><b>→</b></button>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="case1.js"></script>
+  <script src="case2.js"></script>
+  <script src="case3.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

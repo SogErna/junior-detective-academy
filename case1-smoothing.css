@@ -1,0 +1,23 @@
+.tri-row.needs-review {
+  margin-left: -8px;
+  padding-left: 8px;
+  border-left: 4px solid #ff735f;
+  background: #8e251825;
+}
+.tri-row.row-correct {
+  border-left: 4px solid #8fd14f;
+  background: #52862a18;
+}
+.tri-row.row-correct .chosen {
+  background: #79a93b;
+  color: #fff;
+}
+.row-help {
+  display: block;
+  min-height: 18px;
+  margin-top: 8px;
+  color: #ffab82;
+}
+.row-correct .row-help { color: #a9db73; }
+.evidence-summary { line-height: 1.65; }
+.label-buttons button:disabled { cursor: default; opacity: .85; }
